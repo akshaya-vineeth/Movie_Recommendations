@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: movie-recommender-system
+Version: 1.0.0
+Summary: A Movie Recommender System built using Python and Streamlit.
+Author: Vineeth
+Description-Content-Type: text/markdown
+Requires-Dist: streamlit
+Dynamic: author
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: requires-dist
+Dynamic: summary
+
+Movies Recommender System

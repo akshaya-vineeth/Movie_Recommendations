@@ -1,0 +1,6 @@
+streamlit
+
+
+
+#local_packages
+-e .
